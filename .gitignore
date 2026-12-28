@@ -1,0 +1,15 @@
+# IDE files (run configurations here can hold API keys)
+.idea/
+*.iml
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local secrets
+.env
+.env.*
+!.env.example
